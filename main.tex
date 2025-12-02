@@ -1,0 +1,151 @@
+\documentclass[10pt]{article}
+\pagestyle{empty}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{parskip}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{lmodern} % Better font for PDFLaTeX
+\usepackage{fontawesome5} % For icons
+
+% Color scheme
+\definecolor{primary}{RGB}{0, 51, 102}
+\definecolor{accent}{RGB}{0, 112, 192}
+
+% Section formatting
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries\scshape\color{primary}}{\thesection}{0.5em}{}[{\titlerule[0.8pt]}]
+\titlespacing*{\section}{0pt}{10pt}{6pt}
+
+% Custom commands
+\newcommand{\resumeItem}[1]{%
+  \item{\small #1} \vspace{1pt}%
+}
+
+\newcommand{\resumeSubheading}[4]{%
+  \vspace{2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{1pt}%
+}
+
+\newcommand{\techStack}[1]{%
+  \item[] \footnotesize \textcolor{accent}{\textbf{#1}}%
+}
+
+\begin{document}
+
+% Header
+\begin{center}
+  {\Huge \textbf{Andrew Stevenson}} \\[5pt]
+  \faEnvelope\ \href{mailto:andystevenson910@gmail.com}{andystevenson910@gmail.com} 
+  $|$ \faPhone\ \href{tel:8019955032}{801-995-5032} 
+  $|$ \faGithub\ \href{https://github.com/andystevenson910?tab=repositories}{@andystevenson910}
+  $|$ \faLinkedin\ \href{https://www.linkedin.com/in/andystevenson910}{@andystevenson910}
+\end{center}
+
+% Objective
+\vspace{-2pt}
+\section*{Objective}
+\noindent
+Computer science graduate with a strong foundation in systems programming and hardware integration. Independently funded college by flipping cars and performing automotive repairs as a self-employed entrepreneur, alongside formal work experience in licensed shop. Seeking opportunities to apply college degree in a professional environment.
+
+
+% Education
+\vspace{-4pt}
+\section{Education}
+\begin{itemize}[leftmargin=*,noitemsep]
+\vspace{-4pt}
+  \resumeSubheading
+    {Utah State University}{Logan, UT}
+    {Bachelor of Science in Computer Science}{May 2025}
+  \item[] \textit{GPA: 3.76/4.0}
+\end{itemize}
+\vspace{-4pt}
+% Projects
+\section{Technical Projects}
+
+\begin{itemize}
+[leftmargin=*,noitemsep]
+    \vspace{-4pt}
+
+        \resumeSubheading{\href{https://github.com/andystevenson910/DrumkitSpotify}{Philter: Tinder but for your photos} \faLink\ }{}
+    {Android Application}{Kotlin, App building, TensorFlow, local AI}
+  \begin{itemize}[nosep,leftmargin=5pt]
+      \resumeItem{Created tinder like (swipe based) photo library cleaning app and released to Google Play Store}
+    \resumeItem{Utilized KNN algorithm to create an AI that suggests photos deemed clutter based on prior swiping and image feature extraction and runs locally.}
+  \end{itemize}
+  
+  \resumeSubheading{\href{https://www.boardingandskiing.com}{Ski Tracker:  Geofenced ski resort tracker} \faLink\ }{}
+    {Web App}{Firebase, NoSQL, Typescript}
+  \begin{itemize}[nosep,leftmargin=5pt]
+    \resumeItem{Engineered geofenced resort tracker (Next.js/TypeScript/Firebase) validating user proximity via Geolocation API}
+    \resumeItem{Converted legacy JSON resort data to CSV format for Firestore import, enabling support for 800+ US ski resorts}
+  \end{itemize}
+
+
+  
+  
+  \resumeSubheading{\href{https://github.com/andystevenson910/CppHIP8emu}{CppHip8Emu: C++ Chip-8 Emulator} \faLink\ }{}
+    {Low-Level System Emulation}{C++, Assembly, SDL}
+  \begin{itemize}[nosep,leftmargin=5pt]
+  \resumeItem{Implemented 35+ CHIP-8 opcodes in C++, accurately simulating CPU cycles and memory registers}
+    \resumeItem{Built an SDL2-based rendering pipeline to scale and display the 64×32 monochrome framebuffer, achieving efficient real-time visualization of CHIP-8 programs}
+      \end{itemize}
+
+    \resumeSubheading{\href{https://github.com/Samuelk-Chase/CS3450-Software-Engineering}{The Last Game: Endlessly generated AI based card adventure game} \faLink\ }{}
+    {Web App}{React, AWS, SQL, DBMS}
+  \begin{itemize}[nosep,leftmargin=5pt]
+    \resumeItem{Database Lead: Designed and maintained database architecture for AI-generated game content and users}
+    \resumeItem{Secured user data with OAuth 2.0 and configured AWS S3 buckets to serve 500+ dynamic game assets, balancing efficiency and effectiveness}
+  \end{itemize}
+
+
+    \resumeSubheading{\href{https://github.com/andystevenson910/minesweeperTaser}{Taser Minesweeper: Hardware-Augmented Gaming Experience} \faLink\ }{}
+    {Firefox extension and custom circuit}{JavaScript, Microcontrollers}
+  \begin{itemize}[nosep,leftmargin=5pt]
+    \resumeItem{Built 3-layer system (browser extension → Python HTTP server → Microcontroller) activating stun gun within 50ms of Minesweeper game loss}
+    \resumeItem {Implemented DOM monitoring via MutationObserver detecting loss state through CSS class changes}
+  \end{itemize}
+  
+
+\end{itemize}
+\vspace{-4pt}
+
+% Technical Skills
+\section{Technical Proficiencies}
+\begin{itemize}[leftmargin=*,noitemsep]
+  \techStack{Programming Languages}
+  \item[] C++, Python, Assembly, TypeScript/Javascript, SQL, HTML/CSS, Java
+  
+  \techStack{Frameworks \& Libraries}
+  \item[] React, Node.js, OpenMP, MPI, CUDA, SDL, Next.js
+  
+  \techStack{Tools \& Platforms}
+  \item[] Git, CMake, Postman, AWS S3, Supabase, Firebase, Odoo, Web APIs
+  
+  \techStack{Concepts}
+  \item[] Database Design, Microcontroller Programming, Circuits, USB Protocols, Emulation, Image Processing
+\end{itemize}
+\vspace{-4}
+\section{Employment}
+\begin{itemize}[leftmargin=*,noitemsep]
+\vspace{-4pt}
+  \resumeSubheading
+    {Grease Monkey}{Logan, UT}
+    {Sales and Lube Technician}{May 2023 -- Aug 2025} 
+    \begin{itemize}[nosep,leftmargin=5pt]
+      \resumeItem{Promoted to lead sales role after demonstrating strong communication and customer service skills}
+      \resumeItem{Explained and recommended vehicle services to customers, significantly improving sales performance}
+      \resumeItem{Performed oil changes, fluid checks, tire rotations, and other preventative maintenance services}
+    \end{itemize}
+\end{itemize}
+\vspace{-4pt}
+
+
+
+
+\end{document}
